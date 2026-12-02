@@ -33,6 +33,7 @@ Personal dotfiles. Each config lives in its own directory with a `setup.sh` (or 
 | Config | Description | Preview |
 | --- | --- | --- |
 | [`shared/btop`](./shared/btop) | btop theme setup | ![btop](./shared/btop/btop.png) |
+| [`shared/kitty`](./shared/kitty) | Terminal emulator | - |
 | [`shared/nvim`](./shared/nvim) | Neovim (LazyVim-based) | ![nvim](./shared/nvim/nvim.png) |
 | [`shared/tmux`](./shared/tmux) | Terminal multiplexer | ![tmux](./shared/tmux/tmux.png) |
 | [`shared/zsh`](./shared/zsh) | Shell (oh-my-zsh) | ![zsh](./shared/zsh/zsh.png) |

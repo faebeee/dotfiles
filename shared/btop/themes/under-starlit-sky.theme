@@ -1,0 +1,76 @@
+#Under Starlit Sky theme
+# Based on the wallpaper Under_Starlit_Sky.png
+
+# Main background
+theme[main_bg]="#131313"
+
+# Main text color
+theme[main_fg]="#e2e2e2"
+
+# Title color for boxes
+theme[title]="#c6c6c6"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#ffffff"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#1f1f1f"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#e2e2e2"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#474747"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#c6c6c6"
+
+# Misc colors for processes box
+theme[proc_misc]="#ababab"
+
+# Box outline colors
+theme[cpu_box]="#1f1f1f"
+theme[mem_box]="#1f1f1f"
+theme[net_box]="#1f1f1f"
+theme[proc_box]="#1f1f1f"
+theme[div_line]="#1f1f1f"
+
+# Temperature graph colors
+theme[temp_start]="#474747"
+theme[temp_mid]="#7d7d7d"
+theme[temp_end]="#ffb4ab"
+
+# CPU graph colors
+theme[cpu_start]="#1f1f1f"
+theme[cpu_mid]="#ababab"
+theme[cpu_end]="#ffffff"
+
+# Mem/Disk free meter
+theme[free_start]="#1f1f1f"
+theme[free_mid]="#ababab"
+theme[free_end]="#c6c6c6"
+
+# Mem/Disk cached meter
+theme[cached_start]="#1f1f1f"
+theme[cached_mid]="#7d7d7d"
+theme[cached_end]="#ababab"
+
+# Mem/Disk available meter
+theme[available_start]="#1f1f1f"
+theme[available_mid]="#c6c6c6"
+theme[available_end]="#ffffff"
+
+# Mem/Disk used meter
+theme[used_start]="#1f1f1f"
+theme[used_mid]="#7d7d7d"
+theme[used_end]="#ffb4ab"
+
+# Download graph colors
+theme[download_start]="#131313"
+theme[download_mid]="#ababab"
+theme[download_end]="#ffffff"
+
+# Upload graph colors
+theme[upload_start]="#131313"
+theme[upload_mid]="#7d7d7d"
+theme[upload_end]="#ffb4ab"

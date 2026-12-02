@@ -1,3 +1,7 @@
+[config_migration_reminders]
+last_notification = """1796207569
+b0351adb207cec94"""
+
 [screenshot]
 last_region = "3509,1474,1836,1081"
 

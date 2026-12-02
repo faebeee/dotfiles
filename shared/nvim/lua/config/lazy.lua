@@ -22,8 +22,9 @@ require("lazy").setup({
       import = "lazyvim.plugins",
       opts = {
         --colorscheme = "muted-grey",
+        colorscheme = "overgrown",
         --colorscheme = "noctalia",
-        colorscheme = "cyberpunk",
+        --colorscheme = "cyberpunk",
         --colorscheme = "sorbet",
       },
     },

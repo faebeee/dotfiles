@@ -1,5 +1,9 @@
+[config_migration_reminders]
+last_notification = """1796207569
+b0351adb207cec94"""
+
 [screenshot]
-last_region = "3518,1480,1809,1069"
+last_region = "3509,1474,1836,1081"
 
 [security_migrations]
 calendar_credentials_v1 = true

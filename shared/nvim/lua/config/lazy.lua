@@ -26,6 +26,7 @@ require("lazy").setup({
         --colorscheme = "noctalia",
         --colorscheme = "cyberpunk",
         --colorscheme = "sorbet",
+        --colorscheme = "under-starlit-sky",
       },
     },
     -- import/override with your plugins

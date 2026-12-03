@@ -48,8 +48,5 @@ export NVM_DIR="$HOME/.nvm"
 export PATH=$HOME/.opencode/bin:$PATH
 
 #colorscript
-export PATH="/home/fabs/.local/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
 
-# kilo
-export PATH=/home/fabs/.kilo/bin:$PATH

@@ -1,6 +1,15 @@
 # dotfiles
 
-Personal dotfiles. Each config lives in its own directory with a `setup.sh` (or similar) that symlinks/installs it into place — there's no central installer, so run the script inside each directory you want to apply.
+Personal dotfiles. Each config lives in its own directory with a `setup.sh` (or similar) that symlinks/installs it into place. Run the script from inside its directory to apply a single config.
+
+## Arch Linux: full machine setup
+
+```sh
+./install-arch.sh                 # update system, install apps, set zsh as shell, apply all Linux + shared configs
+./install-arch.sh --skip-apps     # only apply configs
+./install-arch.sh --skip-configs  # only install apps
+./install-arch.sh --with-greeter  # also set up noctalia-greeter (restarts greetd)
+```
 
 ## macOS
 

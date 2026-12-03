@@ -7,7 +7,7 @@ Config for [kitty](https://sw.kovidgoyal.net/kitty/), a GPU-accelerated terminal
 - `background_opacity 0.6` for a translucent window
 - `cursor_trail 1` for a subtle cursor trail effect
 - `window_padding_width 4` for comfortable padding
-- `noctalia` theme (Noctalia palette), included via `include themes/noctalia.conf`
+- `cyberpunk` theme (dark, neon pink/purple/cyan palette), included via `include ./theme.conf` -> `themes/cyberpunk.conf`
 
 ## Setup
 

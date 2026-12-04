@@ -14,6 +14,7 @@ PACKAGES=(
   unzip
   ripgrep
   fd
+  go
 
   # terminal + shell
   kitty

@@ -130,7 +130,8 @@ if [ "$SKIP_CONFIGS" = false ]; then
   # Linux
   run_setup linux/rofi
   run_setup linux/chromium-apps
-  run_setup linux/noctalia-hypr
+  run_setup linux/hyprland
+  run_setup linux/noctalia
 
   if [ "$WITH_GREETER" = true ]; then
     run_setup linux/noctalia-greeter

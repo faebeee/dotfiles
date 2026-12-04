@@ -28,7 +28,8 @@ Personal dotfiles. Each config lives in its own directory with a `setup.sh` (or 
 | [`linux/fedora`](./linux/fedora) | Fedora app bootstrap | - |
 | [`linux/ghostty`](./linux/ghostty) | Terminal emulator (Linux variant) | - |
 | [`linux/chromium-apps`](./linux/chromium-apps) | Chrome/Chromium web app launchers | - |
-| [`linux/noctalia-hypr`](./linux/noctalia-hypr) | Hyprland WM + Noctalia shell | ![noctalia-hypr](./linux/noctalia-hypr/noctalia/noctalia.png) |
+| [`linux/hyprland`](./linux/hyprland) | Hyprland window manager | ![hyprland](./linux/hyprland/hypr.png) |
+| [`linux/noctalia`](./linux/noctalia) | Noctalia shell (bar, launcher, control center) | ![noctalia](./linux/noctalia/noctalia.png) |
 
 ## SketchyBar themes
 

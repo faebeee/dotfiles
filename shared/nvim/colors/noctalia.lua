@@ -1,4 +1,4 @@
--- Generated from the active Noctalia theme (see linux/noctalia-hypr/hypr/noctalia.lua
+-- Generated from the active Noctalia theme (see linux/hyprland/noctalia.lua
 -- and shared/btop/themes/noctalia.theme for the source palette), with contrast and hue
 -- separation boosted for better readability while staying in the same sage/olive family.
 

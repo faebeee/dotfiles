@@ -1,5 +1,5 @@
 -- "cyberpunk": navy/gold/blue palette lifted from the currently active Noctalia
--- theme (see linux/noctalia-hypr generated configs: ~/.config/kitty/themes/noctalia.conf,
+-- theme (see linux/hyprland & linux/noctalia generated configs: ~/.config/kitty/themes/noctalia.conf,
 -- ~/.config/gtk-4.0/noctalia.css, ~/.config/btop/themes/noctalia.theme, and
 -- ~/.config/alacritty/themes/noctalia.toml for the source palette).
 --

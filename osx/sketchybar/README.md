@@ -9,7 +9,7 @@ Config for [SketchyBar](https://github.com/FelixKratz/SketchyBar), a customizabl
 - Three floating "islands" instead of one continuous bar: the bar itself is
   transparent and each group of items sits on its own rounded, shadowed
   bracket background
-- Layout mirrors the [Noctalia](../../linux/noctalia-hypr/noctalia) bar: items
+- Layout mirrors the [Noctalia](../../linux/noctalia) bar: items
   grouped into `left` (start), `center`, and `right` (end) sections
 - Left island: app launcher + AeroSpace workspace indicator
 - Workspace indicator: one icon per AeroSpace workspace; the focused one is
